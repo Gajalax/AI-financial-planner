@@ -1,0 +1,323 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #F3F4F6; /* light gray background */
+    color: #111827; /* dark text */
+}
+
+header {
+    background: #00CFFF; /* deep blue */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+section {
+    padding: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.feature-box {
+    background: #EFF6FF; /* soft light blue */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 45%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.feature-box h2 {
+    margin-top: 0;
+    color: #1E3A8A;
+}
+
+.overview {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.overview button, .planner-form button {
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #3B82F6, #60A5FA);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.overview button:hover, .planner-form button:hover {
+    background: linear-gradient(90deg, #2563EB, #3B82F6);
+}
+
+
+.planner-form input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column; /* stack vertically */
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #EFF6FF; /* card background */
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.checkbox-group label:hover {
+    background: #DBEAFE; /* slightly darker on hover */
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+.checkbox-group input[type="checkbox"] {
+    transform: scale(1.2); /* bigger checkbox */
+}
+.charts {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.chart-container {
+    width: 45%;        /* each chart takes 45% of page width */
+    max-width: 400px;  /* limit max width */
+    height: auto;
+    background: #EFF6FF;   /* optional background for charts */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+/* --- Landing Page Hero Section --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    padding: 15px 30px;
+    font-size: 1rem;
+    background: linear-gradient(90deg, #FBBF24, #F59E0B);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: linear-gradient(90deg, #F59E0B, #D97706);
+}
+
+.hero-image img {
+    width: 300px;
+    max-width: 100%;
+}
+
+/* --- Feature Cards --- */
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 10%;
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.feature-card .icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.feature-card h2 {
+    margin-bottom: 10px;
+    color: #00CFFF; /* changed to aqua blue */
+}
+
+
+/* --- Counters Section --- */
+
+
+
+.counter {
+    text-align: center;
+}
+
+
+.counters {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 10%;
+    color: #00CFFF; /* dark blue for better visibility */
+    gap: 20px;
+}
+
+.counter h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #00CFFF; /* ensure number is visible */
+}
+/* Floating chat button */
+.chat-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #3B82F6;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 1000;
+    transition: transform 0.3s;
+}
+
+.chat-button:hover {
+    transform: scale(1.1);
+}
+
+/* Chat box */
+.chat-box {
+    position: fixed;
+    right: 20px;
+    bottom: 80px;
+    width: 300px;
+    max-height: 400px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.chat-header {
+    background: #3B82F6;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-body {
+    padding: 10px;
+    height: 250px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+}
+
+.chat-box input {
+    border: none;
+    border-top: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+    outline: none;
+}
+
+.category-input {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.goal-section {
+    display: flex;
+    flex-wrap: wrap;       /* Allows items to move to next line if needed */
+    align-items: center;
+    gap: 10px;             /* Space between inputs and buttons */
+    margin-bottom: 20px;   /* Space below the whole goal section */
+}
+
+.goal-section input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.add-goal, .get-suggestions {
+    background-color: #00CFFF; /* Aqua Blue */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.add-goal:hover, .get-suggestions:hover {
+    background-color: #00FFFF;
+}
+
+#result {
+    margin-top: 25px;
+    font-size: 1rem;
+}

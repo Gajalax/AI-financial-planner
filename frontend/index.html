@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Financial Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.2.0/countUp.min.js"></script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Your Personal AI Money Buddy 💰</h1>
+            <p>Track, Save, and Grow your finances effortlessly with smart AI suggestions!</p>
+            <button onclick="goToPlanner()" class="cta-button">Check Your Financial Overview →</button>
+        </div>
+        <div class="hero-image">
+            <!-- Illustration or placeholder -->
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="AI Finance Illustration">
+        </div>
+    </header>
+
+    <!-- Feature Section -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="icon">🤝</div>
+            <h2>Support</h2>
+            <p>Always here to guide your savings and budgeting smartly.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🔒</div>
+            <h2>Trustworthy</h2>
+            <p>Secure & private financial advice you can rely on.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">💡</div>
+            <h2>Smart Tips</h2>
+            <p>AI-powered suggestions to make smarter financial decisions.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📊</div>
+            <h2>Insights</h2>
+            <p>Visualize your spending and saving trends at a glance.</p>
+        </div>
+    </section>
+
+    <!-- Animated Counters Section -->
+    <section class="counters">
+        <div class="counter">
+            <h3 id="saved">0</h3>
+            <p>Users Saved ($)</p>
+        </div>
+        <div class="counter">
+            <h3 id="goals">0</h3>
+            <p>Goals Achieved</p>
+        </div>
+        <div class="counter">
+            <h3 id="tips">0</h3>
+            <p>AI Tips Given</p>
+        </div>
+    </section>
+
+
+    <script>
+        function goToPlanner() {
+            window.location.href = "planner.html";
+        }
+
+        // Animated Counters
+        const saved = new CountUp('saved', 0, 50000, 0, 3);
+        const goals = new CountUp('goals', 0, 120, 0, 3);
+        const tips = new CountUp('tips', 0, 2000, 0, 3);
+        saved.start();
+        goals.start();
+        tips.start();
+    </script>
+</body>
+</html>
